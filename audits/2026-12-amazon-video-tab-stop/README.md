@@ -8,15 +8,15 @@
 
 **Before.** Tab lands on the `<video>` between the promo link and Replay. No focus ring, and Enter does nothing.
 
-<video src="./before-fix.mp4" controls playsinline width="720">
-  <a href="./before-fix.mp4">Watch the before video</a>
-</video>
+![Before: tab stops on the deal video with no focus ring](./amz-before.gif)
+
+[before-fix.mp4](./before-fix.mp4)
 
 **After.** Tab moves from the promo link straight to Replay.
 
-<video src="./after-fix.mp4" controls playsinline width="720">
-  <a href="./after-fix.mp4">Watch the after video</a>
-</video>
+![After: tab moves from the promo link to Replay](./amz-after.gif)
+
+[after-fix.mp4](./after-fix.mp4)
 
 ## What broke
 
